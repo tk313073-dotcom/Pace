@@ -1,0 +1,26 @@
+public class StringNumberConcatenation {
+
+    public static void main(String[] args) {
+
+        String name ="akshay";
+        int age = 20;
+        double marks = 85.5;
+
+        String greeting = "Hello " + name;
+        System.out.println(greeting);
+
+        System.out.println("Age: " + age);
+
+        System.out.println("Age next year: " + (age + 1));
+
+        System.out.println("Sum without brackets: " + age + 5);
+
+        System.out.println("Sum with brackets: " + (age + 5));
+
+        String result = "Name: " + name + ", Age: " + age + ", Marks: " + marks;
+        System.out.println(result);
+
+        String total = String.valueOf(age) + String.valueOf(marks);
+        System.out.println("Concatenated Numbers as String: " + total);
+    }
+}
